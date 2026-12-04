@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KK Construction - Building, civil, renovation and all construction works in Jharkhand, India.">
+  <title>KK Construction | Building & Civil Works</title>
+  <style>
+    :root{--navy:#142b45;--orange:#f29b38;--ink:#253449;--muted:#657487;--light:#f5f7fa;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+    a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+    header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 14px #142b4512}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:1.35rem;font-weight:800;color:var(--navy);letter-spacing:.3px}
+    .brand span{color:var(--orange)} nav{display:flex;gap:25px;font-size:.95rem;font-weight:600}
+    nav a:hover{color:#d77c19}.menu{display:none;background:none;border:0;font-size:1.7rem}
+    .hero{background:linear-gradient(90deg,rgba(10,25,43,.88),rgba(10,25,43,.43)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85');background-image:linear-gradient(90deg,rgba(10,25,43,.88),rgba(10,25,43,.43)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85');background-size:cover;background-position:center;min-height:560px;display:flex;align-items:center;color:#fff}
+    .hero-content{max-width:690px;padding:80px 0}.eyebrow{color:#ffc276;text-transform:uppercase;letter-spacing:2px;font-weight:700;font-size:.82rem}
+    h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.08;margin:15px 0 20px}.hero p{font-size:1.12rem;max-width:580px;color:#eef2f6}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:700}
+    .primary{background:var(--orange);color:#1c2938}.secondary{border:1px solid #fff;color:#fff}
+    section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head h2{font-size:2.15rem;color:var(--navy);margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about img{width:100%;height:360px;object-fit:cover;border-radius:12px}
+    .about h2{font-size:2rem;color:var(--navy);line-height:1.2}.about p{color:var(--muted)}
+    .services{background:var(--light)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .service{background:#fff;border-radius:10px;padding:26px;box-shadow:0 8px 28px #142b450b}
+    .service .icon{width:48px;height:48px;border-radius:10px;background:#fff0dc;display:grid;place-items:center;font-size:1.5rem}
+    .service h3{color:var(--navy);margin:16px 0 7px}.service p{color:var(--muted);margin:0;font-size:.95rem}
+    .why{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}.why strong{font-size:1.08rem;color:var(--navy)}.why p{color:var(--muted);font-size:.94rem}
+    .cta{background:var(--navy);color:#fff;text-align:center}.cta h2{font-size:2.2rem;margin:0 0 10px}.cta p{color:#d9e1e9;margin:0 0 24px}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-card{background:var(--light);padding:28px;border-radius:10px}.contact-card h3{color:var(--navy);margin-top:0}
+    .contact-line{margin:14px 0;color:var(--muted)}.contact-line b{color:var(--ink)}
+    form{display:grid;gap:12px}input,textarea{width:100%;padding:13px;border:1px solid #d8e0e8;border-radius:6px;font:inherit}textarea{min-height:120px;resize:vertical}
+    footer{background:#0d2034;color:#d4dde6;padding:25px 0;text-align:center;font-size:.9rem}
+    .small{font-size:.82rem;color:#aab8c7}
+    @media(max-width:760px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 5%;flex-direction:column;gap:15px}.menu{display:block}.nav.open nav{display:flex}.hero{min-height:510px}.about,.contact{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr}.about img{height:270px}}
+    @media(max-width:480px){.grid{grid-template-columns:1fr}section{padding:58px 0}.hero-content{padding:60px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav" id="nav">
+    <a class="brand" href="#home">KK <span>CONSTRUCTION</span></a>
+    <button class="menu" aria-label="Toggle menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#why">Why Us</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container"><div class="hero-content">
+      <div class="eyebrow">Building with trust • Serving Jharkhand</div>
+      <h1>Strong Foundations.<br>Better Living.</h1>
+      <p>KK Construction provides dependable construction solutions for homes, commercial spaces and civil projects across Jharkhand, India.</p>
+      <div class="actions"><a class="btn primary" href="#contact">Get a Free Enquiry</a><a class="btn secondary" href="#services">Explore Services</a></div>
+    </div></div>
+  </section>
+
+  <section id="about">
+    <div class="container about">
+      <img src="https://images.unsplash.com/photo-1541976590-713941de0b3a?auto=format&fit=crop&w=1000&q=80" alt="Construction site" onerror="this.src='https://images.unsplash.com/photo-1541976590-713941de0b3a?auto=format&fit=crop&w=1000&q=80'">
+      <div><div class="eyebrow">About KK Construction</div><h2>Quality work, honest commitment.</h2>
+        <p>KK Construction is focused on delivering practical, reliable construction work with attention to quality, safety and timely coordination.</p>
+        <p>From new construction to renovation and civil work, we aim to make every project straightforward for our clients.</p>
+        <a class="btn primary" href="#contact">Talk to Our Team</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>Our Construction Services</h2><p>One team for a wide range of building and construction requirements.</p></div>
+      <div class="grid">
+        <article class="service"><div class="icon">🏠</div><h3>Residential Construction</h3><p>House construction, structural work and complete home-building support.</p></article>
+        <article class="service"><div class="icon">🏢</div><h3>Commercial Projects</h3><p>Construction support for shops, offices and other commercial spaces.</p></article>
+        <article class="service"><div class="icon">🧱</div><h3>Civil & Structural Work</h3><p>Concrete, masonry, foundation and general civil construction work.</p></article>
+        <article class="service"><div class="icon">🛠️</div><h3>Renovation & Repair</h3><p>Repair, remodeling, extensions and property improvement work.</p></article>
+        <article class="service"><div class="icon">🎨</div><h3>Finishing Work</h3><p>Plastering, flooring, painting and other finishing requirements.</p></article>
+        <article class="service"><div class="icon">📐</div><h3>Project Support</h3><p>Planning coordination and construction support based on project needs.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="container"><div class="section-head"><div class="eyebrow">Why choose us</div><h2>A dependable construction partner</h2><p>We work to make your construction experience clear and hassle-free.</p></div>
+      <div class="why">
+        <div><strong>Quality-focused approach</strong><p>Careful attention to workmanship and materials.</p></div>
+        <div><strong>Clear communication</strong><p>Project discussions and updates at every important step.</p></div>
+        <div><strong>Local service in Jharkhand</strong><p>Reach out to discuss your project and location.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta"><div class="container"><h2>Planning a construction project?</h2><p>Tell us what you have in mind. Let’s discuss how KK Construction can help.</p><a class="btn primary" href="#contact">Contact KK Construction</a></div></section>
+
+  <section id="contact">
+    <div class="container"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Contact Us</h2><p>Share a few details and our team can get back to you.</p></div>
+      <div class="contact">
+        <div class="contact-card"><h3>KK Construction</h3>
+          <div class="contact-line"><b>Service area:</b> Jharkhand, India</div>
+          <div class="contact-line"><b>Business:</b> All construction works</div>
+          <div class="contact-line"><b>Phone:</b> Add your business phone number</div>
+          <div class="contact-line"><b>Email:</b> Add your business email</div>
+          <p class="small">Please replace the sample contact details with your official business details before publishing.</p>
+        </div>
+        <div class="contact-card"><h3>Send an enquiry</h3>
+          <form onsubmit="event.preventDefault();alert('Please connect this form to your email or WhatsApp number before publishing.');">
+            <input aria-label="Your name" placeholder="Your name" required>
+            <input type="tel" aria-label="Phone number" placeholder="Phone number" required>
+            <input aria-label="Project location" placeholder="Project location">
+            <textarea aria-label="Project details" placeholder="Tell us about your project"></textarea>
+            <button class="btn primary" type="submit" style="border:0;cursor:pointer">Submit Enquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container">© <span id="year"></span> KK Construction. All rights reserved. <div class="small">Jharkhand, India</div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
